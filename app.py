@@ -7,4 +7,17 @@ app = Flask("__name__")
 def home():
     return "Hello Hussain"
 
-app.run(debug=True)
+@app.route("/About")
+
+def about():
+    return "About Us"
+
+@app.route("/Contact")
+
+def contact():
+   return "Contact Us" 
+
+
+if __name__ == "__main__":
+ app.run(debug=True)
+
