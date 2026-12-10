@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <title>Conditional Rendering</title>
+</head>
+<body>
+    {% if marks>=90 %}
+    <h2>Your have Scored A+ Grade</h2>
+    {% elif marks >= 85 and marks < 90 %}
+    <h2>Your have scored A Grade</h2>
+    {% elif marks >= 70 and marks < 85 %}
+    <h2>Your have scored B+ Grade</h2>
+    {% elif marks >= 60 and marks < 70 %}
+    <h2>Your have scored B Grade</h2>
+    {% elif marks >= 50 and marks < 60 %}
+    <h2>Your have scored C Grade</h2>
+    {% else %}
+    <h2>Your have scored F Grade</h2>
+    {%endif%}
+</body>
+
+</html>
