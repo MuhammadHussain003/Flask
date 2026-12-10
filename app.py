@@ -1,23 +1,25 @@
-from flask import Flask
+from flask import Flask,render_template
 
-app = Flask("__name__")
+app = Flask(__name__)
 
 @app.route("/")
 
 def home():
-    return "Hello Hussain"
 
-@app.route("/About")
+ storename = "Alpha Solution"
+ location = "Banigala"
+ product = "Camera"
+ price = 120
 
-def about():
-    return "About Us"
 
-@app.route("/Contact")
-
-def contact():
-   return "Contact Us" 
-
+ return render_template("index.html",
+                        storename=storename,
+                        location=location,
+                        product=product,
+                        price = price,
+ )
 
 if __name__ == "__main__":
+
  app.run(debug=True)
 
