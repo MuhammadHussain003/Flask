@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <title>For Loop</title>
+</head> 
+<body>
+    <h1> Courses: </h1>
+    {% for course in courses %}
+    <ol> <h2>{{loop.index}} {{course}}</h2> </ol>
+    {% endfor %}
+    <hr>
+
+    <h1>Student: </h1>
+    {% for key , value in student.items()%}
+    <h2>{{key}} : {{value}}</h2>
+    {% endfor %}
+</body>
+
+</html>
