@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="Eng">
+<head>
+    <title>Flask Tutorial</title>
+</head>
+<body>
+    <header>
+        <h1>Hussain</h1> 
+        {% include "Components/navbar.html" %}
+        <hr>
+    </header>
+    {% block content %}
+    {% endblock %}
+
+    {% include "Components/footer.html" %} 
+    
+</body>
+</html>
